@@ -31,8 +31,8 @@ public class CalculadoraJuros {
         System.out.println("\n---RESULTADO---");
         System.out.printf("O valor investido foi: %.2f\n", valorInvestido);
         System.out.println(nome + " aqui está seu resultado:");
-        System.out.printf("O montante final com juros simples é: %.2f\n (juros: %.2f)", montanteSimples, calcularJurosSimples(valorInvestido, taxa, meses));
-        System.out.printf("O montante final com juros compostos é: %.2f\n (juros: %.2f)", montanteComposto, calcularJurosCompostos(valorInvestido, taxa, meses));
+        System.out.printf("O montante final com juros simples é: %.2f (juros: %.2f)\n", montanteSimples, calcularJurosSimples(valorInvestido, taxa, meses));
+        System.out.printf("O montante final com juros compostos é: %.2f (juros: %.2f)\n", montanteComposto, calcularJurosCompostos(valorInvestido, taxa, meses));
         System.out.printf("A diferença entre os montantes é: %.2f\n", (montanteComposto - montanteSimples));
         System.out.println(rendeuMais);
         System.out.println("Obrigado por utilizar a calculadora de juros do " + NOME_BANCO + "!");
